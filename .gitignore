@@ -1,0 +1,12 @@
+# Font files — NEVER commit these
+*.otf
+*.ttf
+*.woff
+*.woff2
+*.eot
+*.bdf
+*.pcf
+
+# Temp files
+tmp/
+__pycache__/
